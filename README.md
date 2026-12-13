@@ -2997,4 +2997,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/shudhanshu435/LeetCode/tree/master/3934-smallest-unique-subarray) |
+## DP on Trees
+|  |
+| ------- |
+| [0979-distribute-coins-in-binary-tree](https://github.com/shudhanshu435/LeetCode/tree/master/0979-distribute-coins-in-binary-tree) |
 <!---LeetCode Topics End-->
