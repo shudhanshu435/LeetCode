@@ -2105,6 +2105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/shudhanshu435/LeetCode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/shudhanshu435/LeetCode/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/shudhanshu435/LeetCode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/shudhanshu435/LeetCode/tree/master/0062-unique-paths) |
