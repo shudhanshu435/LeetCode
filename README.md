@@ -912,6 +912,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2204-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/shudhanshu435/LeetCode/tree/master/2204-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2215-finding-3-digit-even-numbers](https://github.com/shudhanshu435/LeetCode/tree/master/2215-finding-3-digit-even-numbers) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/shudhanshu435/LeetCode/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [2262-total-appeal-of-a-string](https://github.com/shudhanshu435/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/shudhanshu435/LeetCode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/shudhanshu435/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2300-construct-string-with-repeat-limit](https://github.com/shudhanshu435/LeetCode/tree/master/2300-construct-string-with-repeat-limit) |
@@ -1346,6 +1347,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/shudhanshu435/LeetCode/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shudhanshu435/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/shudhanshu435/LeetCode/tree/master/2244-number-of-laser-beams-in-a-bank) |
+| [2262-total-appeal-of-a-string](https://github.com/shudhanshu435/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/shudhanshu435/LeetCode/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2300-construct-string-with-repeat-limit](https://github.com/shudhanshu435/LeetCode/tree/master/2300-construct-string-with-repeat-limit) |
 | [2315-count-asterisks](https://github.com/shudhanshu435/LeetCode/tree/master/2315-count-asterisks) |
@@ -2083,6 +2085,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/shudhanshu435/LeetCode/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2187-vowels-of-all-substrings](https://github.com/shudhanshu435/LeetCode/tree/master/2187-vowels-of-all-substrings) |
 | [2262-solving-questions-with-brainpower](https://github.com/shudhanshu435/LeetCode/tree/master/2262-solving-questions-with-brainpower) |
+| [2262-total-appeal-of-a-string](https://github.com/shudhanshu435/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/shudhanshu435/LeetCode/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shudhanshu435/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/shudhanshu435/LeetCode/tree/master/2304-minimum-path-cost-in-a-grid) |
