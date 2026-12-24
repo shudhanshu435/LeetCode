@@ -2150,6 +2150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/shudhanshu435/LeetCode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/shudhanshu435/LeetCode/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/shudhanshu435/LeetCode/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/shudhanshu435/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/shudhanshu435/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shudhanshu435/LeetCode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/shudhanshu435/LeetCode/tree/master/0367-valid-perfect-square) |
@@ -2778,6 +2779,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shudhanshu435/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shudhanshu435/LeetCode/tree/master/0319-bulb-switcher) |
 | [1103-moving-stones-until-consecutive](https://github.com/shudhanshu435/LeetCode/tree/master/1103-moving-stones-until-consecutive) |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/shudhanshu435/LeetCode/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/shudhanshu435/LeetCode/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
